@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="A small starter for building AI-enhanced web app interactions." />
+    <title>AI App Workshop</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Fraunces:opsz,wght@9..144,600;9..144,700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="workshop-shell">
+      <header class="masthead">
+        <p class="eyebrow">Lesson 1 of 5</p>
+        <h1>AI App Workshop</h1>
+        <p class="subtitle">Practice the interaction before you connect the intelligence.</p>
+      </header>
+
+      <section class="workspace" aria-label="Assistant workspace">
+        <aside class="actions-panel">
+          <p class="panel-label">Choose an action</p>
+          <div class="action-list" role="group" aria-label="Assistant actions">
+            <button class="action-button is-active" type="button" data-action="Summarize">Summarize</button>
+            <button class="action-button" type="button" data-action="Explain">Explain</button>
+            <button class="action-button" type="button" data-action="Brainstorm">Brainstorm</button>
+            <button class="action-button" type="button" data-action="Rewrite">Rewrite</button>
+          </div>
+          <p class="tip">A good first AI feature has one clear job.</p>
+        </aside>
+
+        <section class="conversation" aria-label="Conversation">
+          <div class="conversation-header">
+            <div>
+              <p class="panel-label">Working session</p>
+              <p id="active-action" class="active-action">Summarize</p>
+            </div>
+            <span class="local-badge">Local demo</span>
+          </div>
+          <div id="messages" class="messages" aria-live="polite">
+            <article class="message assistant-message">
+              <p class="message-author">Studio assistant</p>
+              <p>Pick an action, write a request, and inspect how the interface behaves. This first pass uses no API key.</p>
+            </article>
+          </div>
+          <form id="prompt-form" class="composer">
+            <label for="prompt">Your request</label>
+            <textarea id="prompt" name="prompt" rows="3" maxlength="600" placeholder="Try: Summarize the key points of this release note..." required></textarea>
+            <div class="composer-footer">
+              <span id="character-count" class="character-count">0 / 600</span>
+              <button id="send-button" class="send-button" type="submit">Ask assistant</button>
+            </div>
+          </form>
+        </section>
+      </section>
+    </main>
+    <script src="app.js"></script>
+  </body>
+</html>
